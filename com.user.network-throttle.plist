@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.user.network-throttle</string>
+    
+    <!-- Set PATH so node can be found -->
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    </dict>
+    
+    <key>ProgramArguments</key>
+    <array>
+        <!-- This path is replaced by install script -->
+        <string>__SCRIPT_PATH__</string>
+        <string>auto</string>
+    </array>
+    
+    <key>WatchPaths</key>
+    <array>
+        <string>/Library/Preferences/SystemConfiguration</string>
+    </array>
+    
+    <key>RunAtLoad</key>
+    <true/>
+    
+    <key>StandardOutPath</key>
+    <string>/tmp/network-throttle.log</string>
+    
+    <key>StandardErrorPath</key>
+    <string>/tmp/network-throttle.err</string>
+</dict>
+</plist>
